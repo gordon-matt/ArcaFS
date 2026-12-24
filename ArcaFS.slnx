@@ -2,12 +2,26 @@
   <Project Path="docker-compose.dcproj" Id="7f1a2c63-9d54-4f2b-8e17-63b0a1d54c2e">
     <Build />
   </Project>
+  <Folder Name="/Data/">
+    <Project Path="ArcaFS.Data.MySql/ArcaFS.Data.MySql.csproj" />
+    <Project Path="ArcaFS.Data.Npgsql/ArcaFS.Data.Npgsql.csproj" />
+    <Project Path="ArcaFS.Data.Sql/ArcaFS.Data.Sql.csproj" />
+    <Project Path="ArcaFS.Data.Sqlite/ArcaFS.Data.Sqlite.csproj" />
+    <Project Path="ArcaFS.Data/ArcaFS.Data.csproj" />
+  </Folder>
+  <Folder Name="/_Solution Items/">
+    <File Path=".cursorignore" />
+    <File Path=".dockerignore" />
+    <File Path=".editorconfig" />
+    <File Path=".env.example" />
+    <File Path=".gitignore" />
+    <File Path="create-installer-win.ps1" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
   <Project Path="ArcaFS.Core/ArcaFS.Core.csproj" />
-  <Project Path="ArcaFS.Data.MySql/ArcaFS.Data.MySql.csproj" />
-  <Project Path="ArcaFS.Data.Npgsql/ArcaFS.Data.Npgsql.csproj" />
-  <Project Path="ArcaFS.Data.Sql/ArcaFS.Data.Sql.csproj" />
-  <Project Path="ArcaFS.Data.Sqlite/ArcaFS.Data.Sqlite.csproj" />
-  <Project Path="ArcaFS.Data/ArcaFS.Data.csproj" />
   <Project Path="ArcaFS.Desktop/ArcaFS.Desktop.csproj" />
   <Project Path="ArcaFS.Models/ArcaFS.Models.csproj" />
   <Project Path="ArcaFS.Services/ArcaFS.Services.csproj" />

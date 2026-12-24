@@ -10,8 +10,8 @@ public class ApplicationDbContextDesignTimeFactory : IDesignTimeDbContextFactory
     public ApplicationDbContext CreateDbContext(string[] args)
     {
         var optionsBuilder = new DbContextOptionsBuilder<ApplicationDbContext>();
-        optionsBuilder.UseMySQL(
-            "Server=localhost;Database=arcafs_design;User=root;Password=design",
+        optionsBuilder.UseMySql(
+            "Server=localhost;Database=arcafs_design;User=root;Password=design", MySqlServerVersions.Resolve(),
             mysql => mysql.MigrationsAssembly(typeof(ApplicationDbContext).Assembly.GetName().Name));
         return new ApplicationDbContext(optionsBuilder.Options);
     }
